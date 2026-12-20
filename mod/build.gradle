@@ -1,0 +1,30 @@
+plugins {
+    id 'eclipse'
+    id 'net.minecraftforge.gradle' version '[6.0.16,6.2)'
+}
+version = '1.0.0'
+group = 'com.schoolescape'
+base { archivesName = 'schoolescape-1.20.1' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+minecraft {
+    mappings channel: 'official', version: '1.20.1'
+    runs {
+        client {
+            workingDirectory project.file('run')
+            mods { schoolescape { source sourceSets.main } }
+        }
+        server {
+            workingDirectory project.file('run-server')
+            mods { schoolescape { source sourceSets.main } }
+        }
+    }
+}
+dependencies {
+    minecraft 'net.minecraftforge:forge:1.20.1-47.2.0'
+}
+tasks.named('jar', Jar).configure {
+    manifest.attributes(['Specification-Title': 'schoolescape', 'Implementation-Version': project.version])
+    finalizedBy 'reobfJar'
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

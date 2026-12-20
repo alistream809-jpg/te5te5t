@@ -1,0 +1,10 @@
+{
+  "minecraft": { "version": "1.20.1", "modLoaders": [ { "id": "forge-47.2.0", "primary": true } ] },
+  "manifestType": "minecraftModpack",
+  "manifestVersion": 1,
+  "name": "School Escape",
+  "version": "1.0.0",
+  "author": "School Escape",
+  "files": [],
+  "overrides": "."
+}

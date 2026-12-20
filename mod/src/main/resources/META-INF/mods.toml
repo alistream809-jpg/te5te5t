@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+[[mods]]
+modId="schoolescape"
+version="1.0.0"
+displayName="School Escape"
+description='''Roleplay high school with AI teachers and students, exams, suspicion, a school economy and a $1,000,000 graduation reward.'''
+[[dependencies.schoolescape]]
+modId="forge"
+mandatory=true
+versionRange="[47,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.schoolescape]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.21)"
+ordering="NONE"
+side="BOTH"

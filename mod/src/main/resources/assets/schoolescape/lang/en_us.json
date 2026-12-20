@@ -1,0 +1,10 @@
+{
+ "itemGroup.schoolescape": "School Escape",
+ "item.schoolescape.teacher_spawn_egg": "Teacher Spawn Egg",
+ "item.schoolescape.student_spawn_egg": "Student Spawn Egg",
+ "item.schoolescape.cheat_sheet": "Cheat Sheet",
+ "item.schoolescape.lunch_tray": "Lunch Tray",
+ "item.schoolescape.diploma": "Graduation Diploma",
+ "entity.schoolescape.teacher": "Teacher",
+ "entity.schoolescape.student": "Student"
+}

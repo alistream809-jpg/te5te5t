@@ -1,0 +1,17 @@
+[school]
+	#Dollars each player starts with
+	startingMoney = 100
+	#Graduation reward in dollars
+	graduationReward = 1000000
+	#Questions in a normal exam
+	questionsPerExam = 5
+	#Questions in the final exam
+	finalQuestions = 10
+	#Pass mark for normal exams in percent
+	passPercent = 60
+	#Student NPCs spawned with the school
+	studentsOnBuild = 18
+	#Suspicion lost per second
+	suspicionDecayPerSecond = 1.5
+	#Build the school at world spawn when the first player joins
+	autoBuildSchool = true
