@@ -16,6 +16,7 @@ jobs:
         run: gradle build --no-daemon
       - name: Assemble modpack
         run: |
+          mkdir -p modpack/mods modpack/config modpack/resourcepacks
           cp mod/build/libs/schoolescape-1.20.1-1.0.0.jar modpack/mods/
           cd modpack && zip -r ../SchoolEscape-Modpack.zip . -x "*.gitkeep"
       - uses: actions/upload-artifact@v4
